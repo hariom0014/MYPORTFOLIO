@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Hariom Soni — Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --indigo:#6366f1; --cyan:#06b6d4; --green:#10b981; --amber:#f59e0b;
+      --bg:#f8faff; --surface:#fff; --text:#0f172a; --text2:#334155; --text3:#64748b; --text4:#94a3b8;
+      --border:#e2e8f0; --font:'Plus Jakarta Sans',sans-serif; --mono:'JetBrains Mono',monospace;
+    }
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+    body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:14px;line-height:1.6;padding:30px 20px;}
+
+    .top-bar{
+      max-width:900px;margin:0 auto 20px;
+      display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
+    }
+    .back-link{
+      color:var(--text3);text-decoration:none;
+      border:1.5px solid var(--border);border-radius:8px;
+      padding:8px 18px;font-size:13px;font-weight:600;transition:all .25s;
+    }
+    .back-link:hover{color:var(--indigo);border-color:var(--indigo);}
+    .print-btn{
+      padding:10px 22px;
+      background:linear-gradient(135deg,var(--indigo),#8b5cf6);
+      color:white;border:none;border-radius:8px;font-size:13px;font-weight:700;cursor:pointer;
+      box-shadow:0 4px 15px rgba(99,102,241,0.3);transition:all .3s;
+    }
+    .print-btn:hover{box-shadow:0 6px 25px rgba(99,102,241,0.45);transform:translateY(-1px);}
+
+    .resume{
+      max-width:900px;margin:0 auto;
+      background:var(--surface);
+      border:1px solid var(--border);
+      border-radius:16px;overflow:hidden;
+      box-shadow:0 8px 40px rgba(99,102,241,0.08);
+    }
+
+    /* HEADER */
+    .rh{
+      background:linear-gradient(135deg,#f8f7ff 0%,#e0f2fe 100%);
+      border-bottom:1px solid var(--border);
+      padding:36px 48px;
+      display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:20px;
+    }
+    .rh-left h1{
+      font-size:44px;font-weight:800;letter-spacing:-1px;
+      background:linear-gradient(135deg,var(--indigo),var(--cyan));
+      -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+    }
+    .rh-role{font-size:14px;color:var(--text3);font-weight:600;letter-spacing:1px;margin-top:6px;text-transform:uppercase;}
+    .rh-chips{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;}
+    .rh-chip{
+      padding:4px 14px;border-radius:20px;font-size:12px;font-weight:600;
+    }
+    .ch-ai{background:linear-gradient(135deg,#ede9fe,#c7d2fe);color:var(--indigo);}
+    .ch-da{background:linear-gradient(135deg,#e0f7fa,#b2ebf2);color:#0284c7;}
+    .ch-tr{background:linear-gradient(135deg,#fef3c7,#fde68a);color:#b45309;}
+
+    .rh-right{display:flex;flex-direction:column;gap:6px;text-align:right;}
+    .rh-right a,.rh-right span{
+      font-size:13px;color:var(--text3);text-decoration:none;transition:color .25s;
+    }
+    .rh-right a:hover{color:var(--indigo);}
+
+    /* BODY */
+    .rb{display:grid;grid-template-columns:1fr 1.05fr;gap:0;}
+    .rc{padding:32px 36px;}
+    .rc:first-child{border-right:1px solid var(--border);}
+
+    .rsec{margin-bottom:28px;}
+    .rsec-t{
+      font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;
+      color:var(--indigo);padding-bottom:8px;border-bottom:2px solid #ede9fe;margin-bottom:16px;
+    }
+
+    /* Summary */
+    .summary{font-size:13px;color:var(--text2);line-height:1.8;}
+
+    /* Exp */
+    .exp-block{margin-bottom:20px;}
+    .exp-h4{font-size:15px;font-weight:700;color:var(--text);margin-bottom:4px;}
+    .exp-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px;}
+    .exp-org{font-size:12px;font-weight:600;color:var(--indigo);}
+    .exp-date{font-size:11px;color:var(--text4);font-family:var(--mono);}
+    .exp-ul{list-style:none;}
+    .exp-ul li{
+      font-size:12.5px;color:var(--text2);padding:3px 0 3px 16px;
+      position:relative;line-height:1.65;
+    }
+    .exp-ul li::before{content:'▹';position:absolute;left:0;color:var(--indigo);}
+
+    /* Edu */
+    .edu-block{margin-bottom:14px;}
+    .edu-block h4{font-size:13px;font-weight:700;color:var(--text);margin-bottom:3px;}
+    .edu-meta{display:flex;justify-content:space-between;flex-wrap:wrap;}
+    .edu-school{font-size:12px;color:var(--text3);}
+    .edu-grade{font-size:12px;font-weight:700;color:var(--green);font-family:var(--mono);}
+
+    /* Skills */
+    .sk-grp{margin-bottom:14px;}
+    .sk-lbl{font-size:10px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:6px;}
+    .chips{display:flex;flex-wrap:wrap;gap:6px;}
+    .chip{
+      font-size:11px;padding:3px 10px;border-radius:6px;
+      background:#f8faff;border:1px solid var(--border);color:var(--text3);font-family:var(--mono);
+    }
+
+    /* Projects */
+    .proj-b{
+      margin-bottom:16px;padding:14px;
+      border:1px solid var(--border);border-radius:10px;
+      background:#fafbff;
+    }
+    .proj-b h4{font-size:13px;font-weight:700;color:var(--indigo);margin-bottom:5px;}
+    .proj-b p{font-size:12px;color:var(--text2);line-height:1.65;margin-bottom:7px;}
+    .proj-tags{display:flex;flex-wrap:wrap;gap:5px;}
+    .proj-tags span{
+      font-size:10px;padding:2px 8px;border-radius:5px;
+      background:rgba(99,102,241,0.07);border:1px solid rgba(99,102,241,0.15);
+      color:var(--indigo);font-family:var(--mono);
+    }
+
+    /* Competencies */
+    .comp-g{display:grid;grid-template-columns:1fr 1fr;gap:7px;}
+    .comp-i{font-size:12px;color:var(--text2);display:flex;align-items:center;gap:7px;}
+    .comp-i::before{content:'✓';color:var(--green);font-weight:700;}
+
+    /* Soft */
+    .soft-w{display:flex;flex-wrap:wrap;gap:7px;}
+    .soft-t{
+      font-size:11px;padding:4px 12px;border-radius:20px;
+      border:1px solid var(--border);color:var(--text3);
+    }
+
+    /* Lang */
+    .lang-r{display:flex;align-items:center;gap:10px;margin-bottom:9px;}
+    .lang-r span:first-child{font-size:12px;color:var(--text2);width:55px;}
+    .lang-r span:last-child{font-size:11px;color:var(--text4);width:80px;}
+    .lang-bar{flex:1;height:5px;background:#f1f5f9;border-radius:3px;overflow:hidden;}
+    .lang-bar div{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--indigo),var(--cyan));}
+
+    /* Links */
+    .links-l{display:flex;flex-direction:column;gap:7px;}
+    .link-i{
+      display:flex;align-items:center;gap:10px;
+      font-size:12.5px;color:var(--text3);text-decoration:none;transition:color .25s;
+    }
+    .link-i:hover{color:var(--indigo);}
+    .li-ic{
+      width:20px;height:20px;border-radius:5px;
+      background:rgba(99,102,241,0.1);display:flex;align-items:center;justify-content:center;
+      font-size:10px;color:var(--indigo);font-weight:700;flex-shrink:0;
+    }
+
+    @media(max-width:680px){
+      .rb{grid-template-columns:1fr;}
+      .rc:first-child{border-right:none;border-bottom:1px solid var(--border);}
+      .rh{flex-direction:column;}
+      .rh-right{text-align:left;}
+    }
+    @media print{
+      body{background:white;padding:0;}
+      .top-bar{display:none;}
+      .resume{border:none;box-shadow:none;border-radius:0;}
+      .rh{background:none;}
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <a href="index.html" class="back-link">← Back to Portfolio</a>
+    <button class="print-btn" onclick="window.print()">⬇ Download PDF</button>
+  </div>
+
+  <div class="resume">
+    <div class="rh">
+      <div class="rh-left">
+        <h1>HARIOM SONI</h1>
+        <div class="rh-role">AI/ML Engineer · Data Analyst · Trainer</div>
+        <div class="rh-chips">
+          <span class="rh-chip ch-ai">AI/ML Engineering</span>
+          <span class="rh-chip ch-da">Data Analytics</span>
+          <span class="rh-chip ch-tr">Training &amp; Teaching</span>
+        </div>
+      </div>
+      <div class="rh-right">
+        <span>📍 Bhopal, Madhya Pradesh</span>
+        <a href="tel:9302423440">📞 +91 9302423440</a>
+        <a href="mailto:hariomsoni0014@gmail.com">✉️ hariomsoni0014@gmail.com</a>
+        <a href="https://github.com/hariom0014" target="_blank">⌥ github.com/hariom0014</a>
+        <a href="https://linkedin.com/in/hariom-soni-b76b65268" target="_blank">🔗 LinkedIn Profile</a>
+        <a href="https://kaggle.com/hariomsoni0014" target="_blank">📊 Kaggle Profile</a>
+      </div>
+    </div>
+
+    <div class="rb">
+      <!-- LEFT -->
+      <div class="rc">
+        <div class="rsec">
+          <div class="rsec-t">Professional Summary</div>
+          <p class="summary">Final-year B.Tech (AI &amp; ML) student and practicing Data Analyst Trainer with hands-on experience building ML models, interactive BI dashboards, and data pipelines. Passionate about turning raw data into intelligent systems and actionable insights. Seeking AI/ML Engineer or Data Analyst roles where I can apply end-to-end data science skills.</p>
+        </div>
+
+        <div class="rsec">
+          <div class="rsec-t">Experience</div>
+          <div class="exp-block">
+            <div class="exp-h4">Data Analyst Trainer</div>
+            <div class="exp-meta">
+              <span class="exp-org">Samyak Computer Classes, Bhopal</span>
+              <span class="exp-date">July 2025 → Present</span>
+            </div>
+            <ul class="exp-ul">
+              <li>Data cleaning, transformation &amp; validation using Python (Pandas, NumPy) &amp; MySQL</li>
+              <li>EDA to identify trends, patterns &amp; outliers across real-world datasets</li>
+              <li>Designed Power BI &amp; Tableau interactive dashboards with drill-down analysis</li>
+              <li>Automated recurring KPI reports — reduced manual effort by ~70%</li>
+              <li>Trained 50+ students in Python, SQL, and data visualization best practices</li>
+              <li>Built recommendation models integrated with Flask web interfaces</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="rsec">
+          <div class="rsec-t">Education</div>
+          <div class="edu-block">
+            <h4>B.Tech — Artificial Intelligence &amp; Machine Learning</h4>
+            <div class="edu-meta">
+              <span class="edu-school">SIRT, Bhopal (RGPV) · 2022–2026</span>
+              <span class="edu-grade">CGPA: 7.09</span>
+            </div>
+          </div>
+          <div class="edu-block">
+            <h4>12th — MP Board</h4>
+            <div class="edu-meta">
+              <span class="edu-school">Shubhash Excellence School, Bhopal</span>
+              <span class="edu-grade">75.2%</span>
+            </div>
+          </div>
+          <div class="edu-block">
+            <h4>10th — MP Board</h4>
+            <div class="edu-meta">
+              <span class="edu-school">G.B. Convent H.R. Sec School, Bhopal</span>
+              <span class="edu-grade">89%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="rsec">
+          <div class="rsec-t">Core Competencies</div>
+          <div class="comp-g">
+            <div class="comp-i">Data Cleaning &amp; EDA</div>
+            <div class="comp-i">ML Model Development</div>
+            <div class="comp-i">Dashboard Development</div>
+            <div class="comp-i">KPI Automation</div>
+            <div class="comp-i">API Integration</div>
+            <div class="comp-i">Statistical Analysis</div>
+            <div class="comp-i">Data Storytelling</div>
+            <div class="comp-i">Model Deployment (Flask)</div>
+          </div>
+        </div>
+
+        <div class="rsec">
+          <div class="rsec-t">Links</div>
+          <div class="links-l">
+            <a href="https://github.com/hariom0014" class="link-i" target="_blank"><div class="li-ic">GH</div> github.com/hariom0014</a>
+            <a href="https://linkedin.com/in/hariom-soni-b76b65268" class="link-i" target="_blank"><div class="li-ic">in</div> hariom-soni-b76b65268</a>
+            <a href="https://kaggle.com/hariomsoni0014" class="link-i" target="_blank"><div class="li-ic">K</div> kaggle.com/hariomsoni0014</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="rc">
+        <div class="rsec">
+          <div class="rsec-t">Technical Skills</div>
+          <div class="sk-grp"><div class="sk-lbl">AI / ML</div>
+            <div class="chips"><span class="chip">Scikit-learn</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">TF-IDF</span><span class="chip">Cosine Similarity</span><span class="chip">K-Means</span></div></div>
+          <div class="sk-grp"><div class="sk-lbl">BI &amp; Visualization</div>
+            <div class="chips"><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">DAX</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span></div></div>
+          <div class="sk-grp"><div class="sk-lbl">Programming &amp; Databases</div>
+            <div class="chips"><span class="chip">Python</span><span class="chip">MySQL</span><span class="chip">SQL</span><span class="chip">Core Java</span><span class="chip">C/C++</span></div></div>
+          <div class="sk-grp"><div class="sk-lbl">Web &amp; Deployment</div>
+            <div class="chips"><span class="chip">Flask</span><span class="chip">FastAPI</span><span class="chip">HTML/CSS</span><span class="chip">JavaScript</span><span class="chip">REST API</span></div></div>
+        </div>
+
+        <div class="rsec">
+          <div class="rsec-t">Projects</div>
+          <div class="proj-b">
+            <h4>🎬 Movie Recommendation System</h4>
+            <p>Content-based ML engine using TF-IDF + cosine similarity. TMDB API integration for posters and trailers. Flask web interface.</p>
+            <div class="proj-tags"><span>Python</span><span>Scikit-learn</span><span>Flask</span><span>TMDB API</span></div>
+          </div>
+          <div class="proj-b">
+            <h4>🚗 Car Recommendation System</h4>
+            <p>Smart Pandas-based filter engine by price, brand &amp; fuel. REST API image integration.</p>
+            <div class="proj-tags"><span>Python</span><span>Flask</span><span>Pandas</span><span>API</span></div>
+          </div>
+          <div class="proj-b">
+            <h4>🏪 Superstore Market Dashboard</h4>
+            <p>15+ custom DAX measures, drill-down by category/region/time, YoY analysis.</p>
+            <div class="proj-tags"><span>Power BI</span><span>DAX</span><span>SQL</span></div>
+          </div>
+          <div class="proj-b">
+            <h4>⚡ Blinkit + 🍔 Swiggy Analytics</h4>
+            <p>Delivery SLA analysis &amp; K-Means customer clustering across 5 segments.</p>
+            <div class="proj-tags"><span>Python</span><span>Tableau</span><span>K-Means</span><span>Seaborn</span></div>
+          </div>
+        </div>
+
+        <div class="rsec">
+          <div class="rsec-t">Soft Skills</div>
+          <div class="soft-w">
+            <span class="soft-t">Teamwork</span><span class="soft-t">Communication</span>
+            <span class="soft-t">Problem Solving</span><span class="soft-t">Critical Thinking</span>
+            <span class="soft-t">Adaptability</span><span class="soft-t">Time Management</span>
+          </div>
+        </div>
+
+        <div class="rsec">
+          <div class="rsec-t">Languages</div>
+          <div class="lang-r">
+            <span>Hindi</span>
+            <div class="lang-bar"><div style="width:100%"></div></div>
+            <span>Native</span>
+          </div>
+          <div class="lang-r">
+            <span>English</span>
+            <div class="lang-bar"><div style="width:78%"></div></div>
+            <span>Professional</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

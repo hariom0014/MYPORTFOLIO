@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hariom Soni | AI/ML Engineer & Data Analyst</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Clash+Display:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ANIMATED BG GRID -->
+<div class="bg-grid"></div>
+<div class="bg-orbs">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
+
+<!-- CURSOR -->
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<!-- NAVBAR -->
+<nav id="nav">
+  <div class="nav-logo">
+    <span class="logo-hs">HS</span>
+    <span class="logo-dot">·</span>
+    <span class="logo-title">AI/ML Engineer</span>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#hero"     class="nlink">Home</a></li>
+    <li><a href="#about"    class="nlink">About</a></li>
+    <li><a href="#skills"   class="nlink">Skills</a></li>
+    <li><a href="#analytics" class="nlink">Analytics</a></li>
+    <li><a href="#projects" class="nlink">Projects</a></li>
+    <li><a href="#resume"   class="nlink">Resume</a></li>
+    <li><a href="#contact"  class="nlink">Contact</a></li>
+  </ul>
+  <a href="mailto:hariomsoni0014@gmail.com" class="nav-cta">Hire Me ↗</a>
+  <button class="hamburger" id="ham" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- ═══════════════════════════════════
+     HERO
+═══════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-pill">
+        <span class="pill-dot"></span>
+        Available for AI/ML &amp; Data Roles
+      </div>
+
+      <h1 class="hero-h1">
+        <span class="h1-top">HARIOM</span>
+        <span class="h1-bot">SONI</span>
+      </h1>
+
+      <div class="hero-roles">
+        <span class="role-chip chip-ai">AI/ML Engineer</span>
+        <span class="role-chip chip-da">Data Analyst</span>
+        <span class="role-chip chip-tr">Trainer</span>
+      </div>
+
+      <p class="hero-desc">
+        Building <strong>intelligent systems</strong> &amp; <strong>data-driven products</strong> — from ML pipelines to interactive dashboards that turn noise into decisions.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#projects" class="btn-solid">View Projects →</a>
+        <a href="resume.html" target="_blank" class="btn-outline">Download Resume ↗</a>
+      </div>
+
+      <div class="hero-counters">
+        <div class="hc-item">
+          <span class="hc-val" data-target="5">0</span><span class="hc-plus">+</span>
+          <span class="hc-label">ML Projects</span>
+        </div>
+        <div class="hc-sep"></div>
+        <div class="hc-item">
+          <span class="hc-val" data-target="10">0</span><span class="hc-plus">+</span>
+          <span class="hc-label">Tools &amp; Frameworks</span>
+        </div>
+        <div class="hc-sep"></div>
+        <div class="hc-item">
+          <span class="hc-val" data-target="96">0</span><span class="hc-plus">%</span>
+          <span class="hc-label">Model Accuracy</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <!-- NEURAL NET SVG ANIMATION -->
+      <div class="nn-wrapper" id="nnCanvas">
+        <canvas id="neuralCanvas"></canvas>
+      </div>
+
+      <!-- FLOATING STAT CARDS -->
+      <div class="stat-card sc-top">
+        <div class="sc-icon">🤖</div>
+        <div class="sc-info">
+          <span class="sc-val">96.4%</span>
+          <span class="sc-label">Model Accuracy</span>
+        </div>
+        <div class="sc-spark">
+          <svg viewBox="0 0 60 24"><polyline points="0,20 12,14 24,17 36,6 48,10 60,2" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </div>
+      </div>
+      <div class="stat-card sc-mid">
+        <div class="sc-icon">📊</div>
+        <div class="sc-info">
+          <span class="sc-val">142K</span>
+          <span class="sc-label">Rows Analyzed</span>
+        </div>
+      </div>
+      <div class="stat-card sc-bot">
+        <div class="sc-icon">⚡</div>
+        <div class="sc-info">
+          <span class="sc-val">5 Dashboards</span>
+          <span class="sc-label">Deployed</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCROLL -->
+  <div class="scroll-down">
+    <div class="sd-line"></div>
+    <span>scroll</span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     ABOUT
+═══════════════════════════════════ -->
+<section id="about">
+  <div class="sec-header">
+    <span class="sec-tag">01 — About</span>
+    <h2 class="sec-h2">Who I Am</h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-card card-glow">
+      <div class="about-avatar-wrap">
+        <div class="about-avatar">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="avGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#6366f1"/>
+                <stop offset="100%" stop-color="#06b6d4"/>
+              </linearGradient>
+            </defs>
+            <circle cx="60" cy="42" r="26" fill="url(#avGrad)" opacity="0.95"/>
+            <ellipse cx="60" cy="100" rx="38" ry="24" fill="url(#avGrad)" opacity="0.8"/>
+          </svg>
+        </div>
+        <div class="avatar-badge">AI/ML</div>
+      </div>
+      <h3 class="about-name">Hariom Soni</h3>
+      <p class="about-role-text">Data Analyst Trainer · AI/ML Student</p>
+      <div class="about-meta">
+        <div class="am-row"><span class="am-icon">📍</span><span>Bhopal, Madhya Pradesh</span></div>
+        <div class="am-row"><span class="am-icon">📧</span><span>hariomsoni0014@gmail.com</span></div>
+        <div class="am-row"><span class="am-icon">📞</span><span>9302423440</span></div>
+        <div class="am-row"><span class="am-icon">🎓</span><span>B.Tech AI/ML — SIRT Bhopal (2026)</span></div>
+        <div class="am-row"><span class="am-icon">📈</span><span>CGPA: 7.09</span></div>
+      </div>
+      <div class="about-socials">
+        <a href="https://github.com/hariom0014"                   target="_blank" class="soc-btn">GitHub</a>
+        <a href="https://linkedin.com/in/hariom-soni-b76b65268"   target="_blank" class="soc-btn">LinkedIn</a>
+        <a href="https://kaggle.com/hariomsoni0014"                target="_blank" class="soc-btn">Kaggle</a>
+      </div>
+    </div>
+
+    <div class="about-story">
+      <h3 class="story-h3">Building at the <em>intersection</em> of AI &amp; Analytics</h3>
+      <p>I'm a <strong>final-year B.Tech student in AI &amp; Machine Learning</strong> at SIRT Bhopal, currently working as a <strong>Data Analyst Trainer</strong> at Samyak Computer Classes — where I bridge the gap between raw data and real-world intelligence.</p>
+      <p>My work spans the complete data-to-AI pipeline: cleaning messy datasets, building ML models, crafting Power BI &amp; Tableau dashboards, and teaching others to do the same. I believe data is only as good as the <strong>story it tells and the decisions it drives.</strong></p>
+
+      <div class="story-highlights">
+        <div class="sh-item">
+          <div class="sh-icon">🔬</div>
+          <div><strong>ML Engineering</strong><br/>Content similarity, recommender systems, classification models</div>
+        </div>
+        <div class="sh-item">
+          <div class="sh-icon">📊</div>
+          <div><strong>Data Analytics</strong><br/>EDA, dashboards, KPI automation, statistical analysis</div>
+        </div>
+        <div class="sh-item">
+          <div class="sh-icon">🏗️</div>
+          <div><strong>Full Pipeline</strong><br/>From raw CSV to production dashboard or deployed ML API</div>
+        </div>
+        <div class="sh-item">
+          <div class="sh-icon">👨‍🏫</div>
+          <div><strong>Trainer &amp; Mentor</strong><br/>Teaching Python, SQL, Power BI to aspiring analysts</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     SKILLS
+═══════════════════════════════════ -->
+<section id="skills">
+  <div class="sec-header">
+    <span class="sec-tag">02 — Skills</span>
+    <h2 class="sec-h2">Tech Stack</h2>
+  </div>
+
+  <div class="skills-tabs">
+    <button class="stab active" data-tab="aiml">AI / ML</button>
+    <button class="stab" data-tab="analytics">Analytics</button>
+    <button class="stab" data-tab="engineering">Engineering</button>
+  </div>
+
+  <div class="skills-panels">
+    <!-- AI/ML TAB -->
+    <div class="spanel active" id="tab-aiml">
+      <div class="skills-2col">
+        <div class="skill-group card-glow">
+          <div class="sg-header">
+            <span class="sg-emoji">🤖</span>
+            <span class="sg-title">Machine Learning</span>
+            <span class="sg-level expert">Intermediate</span>
+          </div>
+          <div class="sg-bars">
+            <div class="sbar-row"><span>Python</span><div class="sbar"><div class="sbar-fill" data-w="90" style="--c:#6366f1"></div></div><span>90%</span></div>
+            <div class="sbar-row"><span>Scikit-learn</span><div class="sbar"><div class="sbar-fill" data-w="72" style="--c:#6366f1"></div></div><span>72%</span></div>
+            <div class="sbar-row"><span>Pandas / NumPy</span><div class="sbar"><div class="sbar-fill" data-w="92" style="--c:#6366f1"></div></div><span>92%</span></div>
+            <div class="sbar-row"><span>EDA</span><div class="sbar"><div class="sbar-fill" data-w="95" style="--c:#6366f1"></div></div><span>95%</span></div>
+          </div>
+          <div class="sg-chips">
+            <span>Classification</span><span>Regression</span><span>Clustering</span><span>TF-IDF</span><span>Cosine Similarity</span>
+          </div>
+        </div>
+        <div class="skill-group card-glow">
+          <div class="sg-header">
+            <span class="sg-emoji">📈</span>
+            <span class="sg-title">Data Visualization</span>
+            <span class="sg-level expert">Advanced</span>
+          </div>
+          <div class="sg-bars">
+            <div class="sbar-row"><span>Matplotlib</span><div class="sbar"><div class="sbar-fill" data-w="88" style="--c:#06b6d4"></div></div><span>88%</span></div>
+            <div class="sbar-row"><span>Seaborn</span><div class="sbar"><div class="sbar-fill" data-w="85" style="--c:#06b6d4"></div></div><span>85%</span></div>
+            <div class="sbar-row"><span>Plotly</span><div class="sbar"><div class="sbar-fill" data-w="70" style="--c:#06b6d4"></div></div><span>70%</span></div>
+          </div>
+          <div class="sg-chips">
+            <span>Heatmaps</span><span>Scatter</span><span>Distribution</span><span>Box Plots</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ANALYTICS TAB -->
+    <div class="spanel" id="tab-analytics">
+      <div class="skills-2col">
+        <div class="skill-group card-glow">
+          <div class="sg-header">
+            <span class="sg-emoji">📊</span>
+            <span class="sg-title">Business Intelligence</span>
+            <span class="sg-level expert">Advanced</span>
+          </div>
+          <div class="sg-bars">
+            <div class="sbar-row"><span>Power BI</span><div class="sbar"><div class="sbar-fill" data-w="88" style="--c:#f59e0b"></div></div><span>88%</span></div>
+            <div class="sbar-row"><span>Tableau</span><div class="sbar"><div class="sbar-fill" data-w="82" style="--c:#f59e0b"></div></div><span>82%</span></div>
+            <div class="sbar-row"><span>DAX</span><div class="sbar"><div class="sbar-fill" data-w="80" style="--c:#f59e0b"></div></div><span>80%</span></div>
+          </div>
+          <div class="sg-chips">
+            <span>Drill-down</span><span>KPI Cards</span><span>Time Intelligence</span><span>Slicers</span>
+          </div>
+        </div>
+        <div class="skill-group card-glow">
+          <div class="sg-header">
+            <span class="sg-emoji">🗄️</span>
+            <span class="sg-title">Databases &amp; SQL</span>
+            <span class="sg-level expert">Advanced</span>
+          </div>
+          <div class="sg-bars">
+            <div class="sbar-row"><span>MySQL</span><div class="sbar"><div class="sbar-fill" data-w="88" style="--c:#10b981"></div></div><span>88%</span></div>
+            <div class="sbar-row"><span>SQL Joins</span><div class="sbar"><div class="sbar-fill" data-w="85" style="--c:#10b981"></div></div><span>85%</span></div>
+            <div class="sbar-row"><span>Window Functions</span><div class="sbar"><div class="sbar-fill" data-w="78" style="--c:#10b981"></div></div><span>78%</span></div>
+          </div>
+          <div class="sg-chips">
+            <span>CTEs</span><span>Subqueries</span><span>Aggregation</span><span>Indexing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ENGINEERING TAB -->
+    <div class="spanel" id="tab-engineering">
+      <div class="skills-2col">
+        <div class="skill-group card-glow">
+          <div class="sg-header">
+            <span class="sg-emoji">🌐</span>
+            <span class="sg-title">Web &amp; APIs</span>
+            <span class="sg-level mid">Intermediate</span>
+          </div>
+          <div class="sg-bars">
+            <div class="sbar-row"><span>Flask</span><div class="sbar"><div class="sbar-fill" data-w="78" style="--c:#8b5cf6"></div></div><span>78%</span></div>
+            <div class="sbar-row"><span>FastAPI</span><div class="sbar"><div class="sbar-fill" data-w="72" style="--c:#8b5cf6"></div></div><span>72%</span></div>
+            <div class="sbar-row"><span>HTML/CSS/JS</span><div class="sbar"><div class="sbar-fill" data-w="80" style="--c:#8b5cf6"></div></div><span>80%</span></div>
+          </div>
+          <div class="sg-chips">
+            <span>REST API</span><span>API Integration</span><span>JSON</span>
+          </div>
+        </div>
+        <div class="skill-group card-glow">
+          <div class="sg-header">
+            <span class="sg-emoji">⚙️</span>
+            <span class="sg-title">Programming</span>
+            <span class="sg-level mid">Solid</span>
+          </div>
+          <div class="sg-bars">
+            <div class="sbar-row"><span>Python</span><div class="sbar"><div class="sbar-fill" data-w="90" style="--c:#ec4899"></div></div><span>90%</span></div>
+            <div class="sbar-row"><span>Core Java</span><div class="sbar"><div class="sbar-fill" data-w="70" style="--c:#ec4899"></div></div><span>70%</span></div>
+            <div class="sbar-row"><span>C / C++</span><div class="sbar"><div class="sbar-fill" data-w="65" style="--c:#ec4899"></div></div><span>65%</span></div>
+          </div>
+          <div class="sg-chips">
+            <span>DSA</span><span>OOP</span><span>Algorithms</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     DATA ANALYTICS SHOWCASE
+═══════════════════════════════════ -->
+<section id="analytics">
+  <div class="sec-header">
+    <span class="sec-tag">03 — Analytics Work</span>
+    <h2 class="sec-h2">Data in Action</h2>
+  </div>
+
+  <!-- LIVE FAKE DASHBOARD -->
+  <div class="dashboard-showcase card-glow">
+    <div class="dash-topbar">
+      <span class="dash-title">📊 Sales Analytics Dashboard — Superstore Data</span>
+      <div class="dash-badges">
+        <span class="db-badge">Power BI</span>
+        <span class="db-badge">142K rows</span>
+        <span class="db-live">● Live Preview</span>
+      </div>
+    </div>
+    <div class="dash-body">
+      <!-- KPI ROW -->
+      <div class="kpi-row">
+        <div class="kpi-card kpi-blue">
+          <span class="kpi-icon">💰</span>
+          <span class="kpi-val" id="kpi1">$0</span>
+          <span class="kpi-lbl">Total Revenue</span>
+          <span class="kpi-chg positive">↑ 18.4%</span>
+        </div>
+        <div class="kpi-card kpi-green">
+          <span class="kpi-icon">📦</span>
+          <span class="kpi-val" id="kpi2">0</span>
+          <span class="kpi-lbl">Total Orders</span>
+          <span class="kpi-chg positive">↑ 12.1%</span>
+        </div>
+        <div class="kpi-card kpi-purple">
+          <span class="kpi-icon">👥</span>
+          <span class="kpi-val" id="kpi3">0</span>
+          <span class="kpi-lbl">Customers</span>
+          <span class="kpi-chg positive">↑ 8.7%</span>
+        </div>
+        <div class="kpi-card kpi-amber">
+          <span class="kpi-icon">📈</span>
+          <span class="kpi-val" id="kpi4">0%</span>
+          <span class="kpi-lbl">Profit Margin</span>
+          <span class="kpi-chg negative">↓ 2.1%</span>
+        </div>
+      </div>
+
+      <!-- CHARTS ROW -->
+      <div class="charts-row">
+        <div class="chart-card">
+          <div class="chart-hdr">Monthly Revenue Trend</div>
+          <canvas id="lineChart" height="120"></canvas>
+        </div>
+        <div class="chart-card">
+          <div class="chart-hdr">Sales by Category</div>
+          <canvas id="barChart" height="120"></canvas>
+        </div>
+        <div class="chart-card chart-small">
+          <div class="chart-hdr">Top Regions</div>
+          <div class="region-list" id="regionList"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ANALYTICS HIGHLIGHTS -->
+  <div class="analytics-highlights">
+    <div class="ah-card card-glow">
+      <div class="ah-icon">🔍</div>
+      <h4>Exploratory Data Analysis</h4>
+      <p>Deep EDA across Swiggy, Blinkit &amp; Superstore datasets — identifying distributions, outliers, correlations &amp; business patterns using Pandas + Seaborn + Matplotlib.</p>
+      <div class="ah-tags"><span>Pandas</span><span>Seaborn</span><span>Matplotlib</span><span>Correlation</span></div>
+    </div>
+    <div class="ah-card card-glow">
+      <div class="ah-icon">📉</div>
+      <h4>KPI &amp; Report Automation</h4>
+      <p>Automated recurring business reports and KPI dashboards using Power BI + DAX — cutting manual reporting time by ~70% at Samyak Computer Classes.</p>
+      <div class="ah-tags"><span>Power BI</span><span>DAX</span><span>KPI</span><span>Automation</span></div>
+    </div>
+    <div class="ah-card card-glow">
+      <div class="ah-icon">🚚</div>
+      <h4>Delivery &amp; Demand Analytics</h4>
+      <p>Analyzed Blinkit's delivery time patterns &amp; demand peaks — segmented by hour, region &amp; product category. Insights used to optimize slot allocation.</p>
+      <div class="ah-tags"><span>Python</span><span>Tableau</span><span>Time-Series</span></div>
+    </div>
+    <div class="ah-card card-glow">
+      <div class="ah-icon">🍽️</div>
+      <h4>Customer Behaviour Segmentation</h4>
+      <p>K-Means clustering on Swiggy data to segment customers by order frequency, cuisine preference &amp; avg. spend. Restaurant performance benchmarking.</p>
+      <div class="ah-tags"><span>K-Means</span><span>Clustering</span><span>Seaborn</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     PROJECTS — HIGH LEVEL
+═══════════════════════════════════ -->
+<section id="projects">
+  <div class="sec-header">
+    <span class="sec-tag">04 — Projects</span>
+    <h2 class="sec-h2">Featured Projects</h2>
+  </div>
+
+  <!-- FEATURED LARGE CARD -->
+  <div class="proj-featured card-glow">
+    <div class="pf-left">
+      <span class="pf-tag">⭐ Featured · ML Engineering</span>
+      <h3>Movie Recommendation System</h3>
+      <p class="pf-desc">An intelligent content-based recommendation engine that analyzes movie metadata (genres, cast, keywords, overview) using <strong>TF-IDF vectorization</strong> and <strong>cosine similarity</strong> to find similar titles. Integrated with TMDB API to display movie posters and trailer links in a Flask web interface.</p>
+      <div class="pf-impact">
+        <div class="pi-item"><span class="pi-val">10K+</span><span class="pi-lbl">Movies indexed</span></div>
+        <div class="pi-item"><span class="pi-val">~96%</span><span class="pi-lbl">Relevance score</span></div>
+        <div class="pi-item"><span class="pi-val">Flask</span><span class="pi-lbl">Web deployed</span></div>
+      </div>
+      <div class="pf-stack">
+        <span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>TF-IDF</span><span>Flask</span><span>TMDB API</span><span>Cosine Similarity</span>
+      </div>
+      <a href="https://github.com/hariom0014" target="_blank" class="btn-solid">View on GitHub →</a>
+    </div>
+    <div class="pf-right">
+      <div class="pf-visual">
+        <div class="pv-label">// Similarity Matrix</div>
+        <div class="pv-grid" id="simGrid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECTS GRID -->
+  <div class="proj-grid">
+
+    <div class="proj-card card-glow" data-color="#f59e0b">
+      <div class="pc-header" style="background: linear-gradient(135deg, #f59e0b22, #f59e0b08)">
+        <span class="pc-emoji">🚗</span>
+        <span class="pc-type">ML · Filter Engine</span>
+      </div>
+      <div class="pc-body">
+        <h3>Car Recommendation<br/>System</h3>
+        <p>Smart multi-filter recommendation engine using Pandas filtering on price, brand, fuel type, and features. Integrated real car images via REST APIs.</p>
+        <div class="pc-highlights">
+          <div class="pch"><span class="pch-dot"></span>Smart price &amp; brand filtering</div>
+          <div class="pch"><span class="pch-dot"></span>Real-time image API integration</div>
+          <div class="pch"><span class="pch-dot"></span>Flask web interface</div>
+        </div>
+        <div class="pc-stack"><span>Python</span><span>Flask</span><span>Pandas</span><span>REST API</span></div>
+        <a href="https://github.com/hariom0014" target="_blank" class="pc-link">GitHub →</a>
+      </div>
+    </div>
+
+    <div class="proj-card card-glow" data-color="#6366f1">
+      <div class="pc-header" style="background: linear-gradient(135deg, #6366f122, #6366f108)">
+        <span class="pc-emoji">🏪</span>
+        <span class="pc-type">BI · Dashboard</span>
+      </div>
+      <div class="pc-body">
+        <h3>Superstore Market<br/>Dashboard</h3>
+        <p>Comprehensive Power BI dashboard with drill-down by category, region &amp; time. Full YoY analysis, running totals, and profit margin breakdowns.</p>
+        <div class="pc-highlights">
+          <div class="pch"><span class="pch-dot"></span>3 drill-down report pages</div>
+          <div class="pch"><span class="pch-dot"></span>15+ custom DAX measures</div>
+          <div class="pch"><span class="pch-dot"></span>Region &amp; category heatmaps</div>
+        </div>
+        <div class="pc-stack"><span>Power BI</span><span>DAX</span><span>SQL</span></div>
+        <a href="https://github.com/hariom0014" target="_blank" class="pc-link">GitHub →</a>
+      </div>
+    </div>
+
+    <div class="proj-card card-glow" data-color="#10b981">
+      <div class="pc-header" style="background: linear-gradient(135deg, #10b98122, #10b98108)">
+        <span class="pc-emoji">⚡</span>
+        <span class="pc-type">Analytics · Logistics</span>
+      </div>
+      <div class="pc-body">
+        <h3>Blinkit Delivery<br/>Dashboard</h3>
+        <p>Operations analytics dashboard tracking demand spikes, delivery SLA breaches, and order behavior across product categories and time windows.</p>
+        <div class="pc-highlights">
+          <div class="pch"><span class="pch-dot"></span>Delivery time segmentation</div>
+          <div class="pch"><span class="pch-dot"></span>Peak demand forecasting</div>
+          <div class="pch"><span class="pch-dot"></span>Category performance KPIs</div>
+        </div>
+        <div class="pc-stack"><span>Python</span><span>Tableau</span><span>Power BI</span></div>
+        <a href="https://github.com/hariom0014" target="_blank" class="pc-link">GitHub →</a>
+      </div>
+    </div>
+
+    <div class="proj-card card-glow" data-color="#ec4899">
+      <div class="pc-header" style="background: linear-gradient(135deg, #ec489922, #ec489908)">
+        <span class="pc-emoji">🍔</span>
+        <span class="pc-type">EDA · Clustering</span>
+      </div>
+      <div class="pc-body">
+        <h3>Swiggy Data Insight<br/>Engine</h3>
+        <p>360° EDA on customer ordering behaviour, restaurant performance &amp; cuisine ratings. K-Means clustering for customer segmentation across cities.</p>
+        <div class="pc-highlights">
+          <div class="pch"><span class="pch-dot"></span>5 customer segments identified</div>
+          <div class="pch"><span class="pch-dot"></span>Cuisine correlation heatmap</div>
+          <div class="pch"><span class="pch-dot"></span>City-wise restaurant ranking</div>
+        </div>
+        <div class="pc-stack"><span>Python</span><span>Seaborn</span><span>Matplotlib</span><span>K-Means</span></div>
+        <a href="https://github.com/hariom0014" target="_blank" class="pc-link">GitHub →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     RESUME
+═══════════════════════════════════ -->
+<section id="resume">
+  <div class="sec-header">
+    <span class="sec-tag">05 — Resume</span>
+    <h2 class="sec-h2">My Record</h2>
+  </div>
+
+  <div class="resume-layout">
+    <div class="resume-card card-glow">
+      <div class="rc-header">
+        <div>
+          <h2 class="rc-name">Hariom Soni</h2>
+          <p class="rc-role-sub">AI/ML Engineer · Data Analyst · Trainer</p>
+        </div>
+        <a href="resume.html" target="_blank" class="btn-solid">Full Resume ↗</a>
+      </div>
+
+      <div class="rc-body">
+        <div class="rc-col">
+          <div class="rc-section">
+            <h4 class="rc-sec-title">Experience</h4>
+            <div class="rc-exp">
+              <div class="rce-dot"></div>
+              <div class="rce-content">
+                <h5>Data Analyst Trainer</h5>
+                <span class="rce-company">Samyak Computer Classes, Bhopal</span>
+                <span class="rce-date">July 2025 → Present</span>
+                <ul class="rce-list">
+                  <li>Data cleaning &amp; EDA using Python (Pandas, NumPy) &amp; MySQL</li>
+                  <li>Built interactive Power BI &amp; Tableau dashboards</li>
+                  <li>Automated KPI reports saving ~70% reporting time</li>
+                  <li>Trained 50+ students in Python, SQL &amp; visualization</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="rc-section">
+            <h4 class="rc-sec-title">Education</h4>
+            <div class="rc-edu-list">
+              <div class="edu-item">
+                <h5>B.Tech — AI &amp; Machine Learning</h5>
+                <span>SIRT Bhopal (RGPV) · 2022–2026</span>
+                <span class="edu-grade">CGPA: 7.09</span>
+              </div>
+              <div class="edu-item">
+                <h5>12th — MP Board</h5>
+                <span>Shubhash Excellence School · 75.2%</span>
+              </div>
+              <div class="edu-item">
+                <h5>10th — MP Board</h5>
+                <span>G.B. Convent H.R. Sec School · 89%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="rc-col">
+          <div class="rc-section">
+            <h4 class="rc-sec-title">Core Competencies</h4>
+            <div class="comp-grid-r">
+              <div class="cgr-item"><span class="cgr-icon">✓</span> Data Cleaning &amp; Preprocessing</div>
+              <div class="cgr-item"><span class="cgr-icon">✓</span> Exploratory Data Analysis</div>
+              <div class="cgr-item"><span class="cgr-icon">✓</span> ML Model Development</div>
+              <div class="cgr-item"><span class="cgr-icon">✓</span> Dashboard Development</div>
+              <div class="cgr-item"><span class="cgr-icon">✓</span> KPI &amp; Report Automation</div>
+              <div class="cgr-item"><span class="cgr-icon">✓</span> API Integration</div>
+              <div class="cgr-item"><span class="cgr-icon">✓</span> Statistical Analysis</div>
+              <div class="cgr-item"><span class="cgr-icon">✓</span> Data Storytelling</div>
+            </div>
+          </div>
+          <div class="rc-section">
+            <h4 class="rc-sec-title">All Skills</h4>
+            <div class="all-chips">
+              <span>Python</span><span>SQL/MySQL</span><span>Power BI</span><span>Tableau</span>
+              <span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span>
+              <span>Flask</span><span>FastAPI</span><span>Scikit-learn</span><span>DAX</span>
+              <span>Core Java</span><span>HTML/CSS</span><span>JavaScript</span><span>Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     CONTACT
+═══════════════════════════════════ -->
+<section id="contact">
+  <div class="sec-header">
+    <span class="sec-tag">06 — Contact</span>
+    <h2 class="sec-h2">Let's Work Together</h2>
+  </div>
+
+  <div class="contact-layout">
+    <div class="contact-left card-glow">
+      <h3>Open to Opportunities</h3>
+      <p>Looking for <strong>AI/ML Engineer</strong>, <strong>Data Analyst</strong>, or <strong>Junior Data Scientist</strong> roles. Also open to freelance dashboards &amp; ML projects.</p>
+
+      <div class="open-roles">
+        <div class="or-item or-ai"><span>🤖</span> AI/ML Engineer</div>
+        <div class="or-item or-da"><span>📊</span> Data Analyst</div>
+        <div class="or-item or-ds"><span>🔬</span> Data Scientist (Jr.)</div>
+        <div class="or-item or-fl"><span>💼</span> Freelance Projects</div>
+      </div>
+
+      <div class="contact-links">
+        <a href="mailto:hariomsoni0014@gmail.com" class="cl-row">
+          <span class="clr-ic">✉️</span>
+          <div><span class="clr-label">Email</span><span class="clr-val">hariomsoni0014@gmail.com</span></div>
+        </a>
+        <a href="tel:9302423440" class="cl-row">
+          <span class="clr-ic">📞</span>
+          <div><span class="clr-label">Phone</span><span class="clr-val">+91 9302423440</span></div>
+        </a>
+        <div class="cl-row">
+          <span class="clr-ic">📍</span>
+          <div><span class="clr-label">Location</span><span class="clr-val">Bhopal, Madhya Pradesh</span></div>
+        </div>
+        <a href="https://github.com/hariom0014" target="_blank" class="cl-row">
+          <span class="clr-ic">⌥</span>
+          <div><span class="clr-label">GitHub</span><span class="clr-val">github.com/hariom0014</span></div>
+        </a>
+        <a href="https://linkedin.com/in/hariom-soni-b76b65268" target="_blank" class="cl-row">
+          <span class="clr-ic">🔗</span>
+          <div><span class="clr-label">LinkedIn</span><span class="clr-val">hariom-soni-b76b65268</span></div>
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-right card-glow">
+      <h3>Send a Message</h3>
+      <form id="cForm" onsubmit="sendMsg(event)">
+        <div class="cf-row">
+          <div class="cf-group">
+            <label>Name</label>
+            <input type="text" placeholder="Your name" required/>
+          </div>
+          <div class="cf-group">
+            <label>Email</label>
+            <input type="email" placeholder="your@email.com" required/>
+          </div>
+        </div>
+        <div class="cf-group">
+          <label>Subject</label>
+          <input type="text" placeholder="AI/ML Role · Data Project · Collaboration"/>
+        </div>
+        <div class="cf-group">
+          <label>Message</label>
+          <textarea rows="5" placeholder="Tell me about the opportunity or project..." required></textarea>
+        </div>
+        <button type="submit" class="btn-solid submit-full">Send Message →</button>
+      </form>
+      <div id="cfSuccess" style="display:none" class="cf-success">
+        ✅ Message sent! I'll reply within 24 hours.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-wrap">
+    <div class="ft-left">
+      <span class="logo-hs">HS</span>
+      <span class="ft-name">Hariom Soni</span>
+      <span class="ft-sep">·</span>
+      <span class="ft-role">AI/ML Engineer &amp; Data Analyst</span>
+    </div>
+    <p class="ft-copy">© 2025 Hariom Soni. Built to impress.</p>
+    <div class="ft-links">
+      <a href="#hero">Home</a><a href="#projects">Projects</a><a href="#analytics">Analytics</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
